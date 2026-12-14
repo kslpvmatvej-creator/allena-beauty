@@ -178,14 +178,14 @@ h2{font-size:clamp(2.6rem,5vw,4.8rem);line-height:1.08;margin-bottom:22px}
 
 /* team */
 .team{background:var(--pearl);padding-top:clamp(56px,7vw,110px)}
-.team-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,2.4vw,32px)}
-.team-card{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);background:#FBF6F1;border:1px solid #E7D8CC;border-radius:28px;overflow:hidden}
-.team-photo{min-height:420px;background:#D8CFC7}
-.team-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;filter:saturate(.88) contrast(1.02)}
-.team-body{padding:clamp(22px,2.5vw,34px);display:flex;flex-direction:column;justify-content:center}
+.team-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,2.4vw,32px);align-items:stretch}
+.team-card{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);background:#FBF6F1;border:1px solid #E7D8CC;border-radius:28px;overflow:hidden;min-height:100%}
+.team-photo{background:#D8CFC7;min-height:100%}
+.team-photo img{width:100%;height:100%;min-height:460px;object-fit:cover;object-position:50% 12%;filter:saturate(.9) contrast(1.02);display:block}
+.team-body{padding:clamp(24px,2.6vw,36px);display:flex;flex-direction:column;justify-content:flex-start;min-height:460px}
 .team-role{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--rose);margin-bottom:10px}
 .team-body h3{font-size:clamp(2rem,3vw,3rem);line-height:1.05;margin-bottom:14px}
-.team-text{color:var(--muted);font-size:16px;max-width:30em}
+.team-text{color:var(--muted);font-size:16px;max-width:32em;min-height:7.5em}
 .team-list{margin:18px 0 0;padding-left:18px;color:var(--muted);display:grid;gap:8px;font-size:15px}
 .strip{display:none}
 
@@ -253,6 +253,9 @@ address{font-style:normal}address p{color:var(--ink)!important;max-width:none}
   .team-grid{grid-template-columns:1fr}
   .team-card{grid-template-columns:1fr}
   .team-photo{min-height:320px}
+  .team-photo img{min-height:320px;height:360px;object-position:50% 20%}
+  .team-body{min-height:auto}
+  .team-text{min-height:0}
   .faq details p{padding-right:0}
   .dock{display:flex;gap:10px;position:fixed;inset:auto 0 0;z-index:80;padding:12px var(--pad) calc(12px + env(safe-area-inset-bottom));background:rgba(19,11,10,.88);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-top:1px solid rgba(245,236,227,.12);transform:translateY(110%);transition:transform .35s}
   body.dock-on .dock{transform:none}
