@@ -174,9 +174,19 @@ h2{font-size:clamp(2.6rem,5vw,4.8rem);line-height:1.08;margin-bottom:22px}
 .masters dt{font:500 1.5rem var(--serif);color:var(--gold)}
 .masters dd{margin:0;opacity:.8;font-size:16px}
 .muted-l{opacity:.65;font-size:16px;max-width:36em}
-.strip{margin-top:clamp(64px,9vw,140px);height:clamp(260px,42vw,640px);position:relative}
-.strip img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
-.strip::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,var(--wine),transparent 30%);z-index:1}
+
+/* team */
+.team{background:var(--pearl);padding-top:clamp(56px,7vw,110px)}
+.team-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,2.4vw,32px)}
+.team-card{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);background:#FBF6F1;border:1px solid #E7D8CC;border-radius:28px;overflow:hidden}
+.team-photo{min-height:420px;background:#D8CFC7}
+.team-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;filter:saturate(.88) contrast(1.02)}
+.team-body{padding:clamp(22px,2.5vw,34px);display:flex;flex-direction:column;justify-content:center}
+.team-role{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--rose);margin-bottom:10px}
+.team-body h3{font-size:clamp(2rem,3vw,3rem);line-height:1.05;margin-bottom:14px}
+.team-text{color:var(--muted);font-size:16px;max-width:30em}
+.team-list{margin:18px 0 0;padding-left:18px;color:var(--muted);display:grid;gap:8px;font-size:15px}
+.strip{display:none}
 
 /* faq */
 .faq details{border-bottom:1px solid var(--line)}
@@ -239,6 +249,9 @@ address{font-style:normal}address p{color:var(--ink)!important;max-width:none}
   .grid{grid-template-columns:1fr;height:auto}
   .ph{aspect-ratio:4/4.6}.p1,.p2{grid-column:auto}
   .masters div{grid-template-columns:1fr;gap:4px}
+  .team-grid{grid-template-columns:1fr}
+  .team-card{grid-template-columns:1fr}
+  .team-photo{min-height:320px}
   .faq details p{padding-right:0}
   .dock{display:flex;gap:10px;position:fixed;inset:auto 0 0;z-index:80;padding:12px var(--pad) calc(12px + env(safe-area-inset-bottom));background:rgba(19,11,10,.88);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-top:1px solid rgba(245,236,227,.12);transform:translateY(110%);transition:transform .35s}
   body.dock-on .dock{transform:none}
